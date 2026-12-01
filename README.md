@@ -20,10 +20,11 @@ Protótipo funcional, responsivo e 100% estático, pronto para GitHub + Netlify.
 
 - **Luiza — Capítulo 7 (recuperação):** `questions-luiza-geografia-cap7.js`. Geografia do 7º ano — economia e setores econômicos no Brasil. 25 questões (10 de múltipla escolha, 3 de classificação/associação e 12 discursivas).
 - **Luiza — Capítulo 8 (recuperação):** `questions-luiza-geografia-cap8.js`. Geografia do 7º ano — o espaço rural brasileiro. 25 questões (8 de múltipla escolha, 2 de classificação/associação e 15 discursivas).
+- **Luiza — Revisão de Matemática:** `questions-luiza-matematica.js`. Matemática do 7º ano — 30 questões: razão e proporção (1–20), regra de três (21–25) e matemática financeira (26–30). Contém duas questões objetivas e 28 discursivas, com resoluções elaboradas e verificadas a partir do enunciado original; o documento enviado não continha gabarito separado.
 - **Anderson:** perfil mantido, sem atividades cadastradas.
 - **Giovana:** perfil mantido, sem atividades cadastradas.
 
-As revisões anteriores de Matemática e História dos alunos foram excluídas do banco de questões do site. Cada recuperação da Luiza tem progresso próprio e pode ser reiniciada separadamente.
+As revisões anteriores de Matemática e História dos alunos foram excluídas do banco de questões do site. As três atividades da Luiza têm progresso próprio e podem ser continuadas e reiniciadas separadamente.
 
 Os enunciados foram transcritos da atividade de Geografia fornecida pelo professor, e as resoluções vêm do gabarito comentado correspondente. Os anos e percentuais pertencem ao material didático e não representam dados atuais de 2026.
 
@@ -38,13 +39,13 @@ Os formatos atuais são:
 - `tipo: 'sequencia'`, com `itens`, `valoresResposta`, `respostasCorretas` e `resolucao`, corrigida automaticamente quando a sequência inteira coincide.
 - `tipo: 'aberta'`, com `enunciado` e `resolucao`. O aluno escreve, confere a resolução e marca “Consegui resolver” ou “Preciso revisar”. A avaliação desta questão é manual pelo aluno; o resultado final inclui essa autoavaliação.
 
-Os capítulos 7 e 8 possuem IDs diferentes dos anteriores e entre si, evitando que o progresso antigo seja misturado com as novas respostas. A seleção mostra os capítulos na ordem 7 e 8.
+Os capítulos 7, 8 e Matemática possuem IDs distintos, evitando misturar respostas de atividades diferentes ou de versões antigas. A seleção mostra primeiro os capítulos 7 e 8 e depois a revisão de Matemática.
 
 **Compatibilidade:** Giovana mantém o identificador interno `jovana`, preservando possíveis links antigos.
 
 ## Verificar questões
 
-Execute `node tests/validar-questoes.cjs` no repositório para validar os dois capítulos, as 50 questões, IDs, tipos, respostas, exclusividade por aluno e ausência dos bancos antigos. O site continua estático e dispensa build.
+Execute `node tests/validar-questoes.cjs` no repositório para validar os três capítulos da Luiza, as 80 questões, IDs, tipos, gabaritos objetivos, exclusividade por aluno e ausência dos bancos antigos. O site continua estático e dispensa build.
 
 ## Reiniciar uma atividade
 
